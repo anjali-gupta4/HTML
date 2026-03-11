@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Tags</title>
+</head>
+<body>
+    <p>There are for major tags to create table: <br>
+    <ol>
+        <li>table tag - It is the main tag which defines that a table has to be made </li>
+        <li>tr - It stands for table row and is defined within table tag. It is used to make rows of table whether it is a heading or data row</li>
+        <li>th - It stands for table header which is generally names of columns like "Name", "Age", "Email" </li>
+        <li>td - It stands for table data and is used to define data cell of a table</li>
+    </ol>
+    tr, th,td tags are defined within table tag. <br>
+    Example of a table is shown below: <br>
+    </p> 
+    <p>More info on tables : <br>
+        Caption: It is used to give title to the table and is defined using &lt;caption&gt; tag.It is used immediately after table tag. It is aligned at centre above the table by default.For example in table shown below , title of the table is "Student Information" <br>
+
+        Column Span: It is used to merge two or more columns of a table. It is done using attribute "colspan" in th or td tag. For example if we want to merge two columns of a table then we will write &lt;th colspan = "2"&gt; or &lt;td colspan = "2"&gt; <br>
+        Row Span: It is used to merge two or more rows of a table. It is done using attribute "rowspan" in th or td tag. For example if we want to merge two rows of a table then we will write &lt;th rowspan = "2"&gt; or &lt;td rowspan = "2"&gt; <br>
+        Border: It is used to give border to the table. It is done using attribute "border" in table tag. For example if we want to give border of 1px to the table then we will write &lt;table border = "1"&gt; <br>
+
+    </p>
+    <hr> 
+    
+    <table border = "1">
+        <caption>Student Information</caption>
+        <tr>
+            <th> Name </th>
+            <th> Age </th>
+            <th> Email </th>
+        </tr>
+
+        <tr>
+            <td> Anjali Gupta </td>
+            <td> 21 </td>
+            <td> anjali@gmail.com </td>
+        </tr>
+
+        <tr>
+            <td> John Doe </td>
+            <td> 22 </td>
+            <td> john@gmail.com </td>
+
+        </tr>
+
+        <tr>
+            <td colspan="2">This cell spans 2 columns</td>
+        </tr>
+
+        <tr>
+            <td colspan="3">This cell spans 3 columns</td>
+        </tr>
+    </table>
+</body>
+</html>
